@@ -43,8 +43,8 @@ These instructions will get you a copy of the project up and running on your loc
 4. Run the project.
 
 ```
-git clone git@github.com:radhanama/gerdisc.git
-cd gerdisc
+git clone https://github.com/ribeiroisaac/saga.git
+cd saga/gerdisc
 dotnet ef database update
 dotnet run
 ```
